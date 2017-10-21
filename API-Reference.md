@@ -17,19 +17,29 @@ Log In using valid user credentials.
 
 If the user's credentials is recognized along with the consumer key and secret, the user info will be returned. 
 
- 
     {
 	    "data": {
-		    "id": 13,
+		    "id": 31,
 		    "username": "sample_username",
 		    "email": "sample@email.com",
+		    "password": "$2y$10$XA17z2sDYSRz0bXrxXjrEeRGHKRXEAFw3VMLTFNBQvwIuC2k9ELj6",
 		    "subscription_id": 1,
-		    "created_at": "2017-10-06 04:31:44",
-		    "updated_at": "2017-10-06 04:31:44",
+		    "created_at": "2017-10-21 03:05:02",
+		    "updated_at": "2017-10-21 03:05:02",
 		    "first_name": "firstname",
 		    "last_name": "lastname"
 	    },
-    } 
+	    "meta": {
+		    "user_id": 31,
+		    "consumer_id": 1,
+		    "token": "ae191fd6c326dedb3eb1c5c381bcf88b",
+		    "status": "active",
+		    "expires_in": 86400,
+		    "updated_at": "2017-10-21 03:05:02",
+		    "created_at": "2017-10-21 03:05:02",
+		    "id": 35
+	    }
+    }
 
 **2. Sign Up – POST /users**  
 Signs up the user with valid consumer key and secret 
@@ -50,13 +60,24 @@ After a successful sign up, the user will be redirected to login and will return
 
     {
 	    "data": {
-		    "id": 13,
+		    "id": 31,
 		    "username": "sample_username",
 		    "email": "sample@email.com",
+		    "password": "$2y$10$XA17z2sDYSRz0bXrxXjrEeRGHKRXEAFw3VMLTFNBQvwIuC2k9ELj6",
 		    "subscription_id": 1,
-		    "created_at": "2017-10-06 04:31:44",
-		    "updated_at": "2017-10-06 04:31:44",
-		    "first_name": "mingming",
-		    "last_name": "animals"
+		    "created_at": "2017-10-21 03:05:02",
+		    "updated_at": "2017-10-21 03:05:02",
+		    "first_name": "firstname",
+		    "last_name": "lastname"
+	    },
+	    "meta": {
+		    "user_id": 31,
+		    "consumer_id": 1,
+		    "token": "ae191fd6c326dedb3eb1c5c381bcf88b",
+		    "status": "active",
+		    "expires_in": 86400,
+		    "updated_at": "2017-10-21 03:05:02",
+		    "created_at": "2017-10-21 03:05:02",
+		    "id": 35
 	    }
-    } 
+    }
